@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><title>Reservas</title>
+<link rel="stylesheet" href="estilos.css"></head>
+<body><div class="contenedor">
+<h1>Registro de Reservas</h1>
+<div id="usuarioInfo"></div>
+<form id="formReserva">
+<input type="date" id="entrada" required>
+<input type="date" id="salida" required>
+<input type="number" id="personas" min="1" placeholder="Cantidad de personas" required>
+<select id="motivo" required>
+<option value="">Motivo de viaje</option><option>Negocios</option><option>Ocio</option><option>Educación</option><option>Salud</option><option>Familia</option>
+</select>
+<select id="habitacion" required>
+<option value="">Tipo habitación</option><option>Estándar</option><option>Suite</option><option>Premium</option>
+</select>
+<h3>Mascotas</h3>
+<div><label><input type="radio" name="mascota" value="Sí"> Sí</label>
+<label><input type="radio" name="mascota" value="No"> No</label></div>
+<textarea id="observaciones" placeholder="Observaciones"></textarea>
+<button type="submit">Registrar Reserva</button>
+</form>
+<h2>Reservas Registradas</h2>
+<table><thead><tr><th>ID</th><th>Entrada</th><th>Salida</th><th>Personas</th><th>Motivo</th><th>Habitación</th><th>Mascota</th><th>Observaciones</th></tr></thead>
+<tbody id="tablaReservas"></tbody></table>
+</div>
+<script src="claseReservaHotel.js"></script>
+<script src="controlReserva.js"></script>
+</body></html>
